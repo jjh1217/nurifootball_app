@@ -1,0 +1,276 @@
+@media(min-width: 768px) {
+    /* loading */
+    .loading p img {
+        margin-bottom: 16px;
+        width: 92px;
+    }
+    .loading p span {font-size: 2rem;}
+
+    /* scroll - move */
+    .scroll-move {
+        right: 40px;
+        bottom: 40px;
+    }
+    .scroll-move span {
+        width: 40px;
+        height: 40px;
+        background-size: 28px;
+    }
+
+    /* box */
+    .box-ft {padding-top: 76px;}
+    .box-tb {padding: 60px 0;}
+    .box-t {padding-top: 60px;}
+    .box-b {padding-bottom: 60px;}
+    .box-lr {padding: 0 76px;}
+    .box-line {height: 14px;}
+
+    /* button */
+    .btn-ftb {padding: 76px 0 180px;}
+    .btn-box {padding: 60px 76px;}
+    .btn-box.half {column-gap: 20px;}
+    .btn {
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+
+    /* form */
+    .form-tit {padding: 76px;}
+    .form-tit h2 {font-size: 2.6rem;}
+    .form-box {row-gap: 28px;}
+    .form-group {grid-template-columns: 108px 1fr;}
+    .form-box.f-100 .form-group {grid-template-columns: 140px 1fr;}
+    .form-box.f-60 .form-group {grid-template-columns: 84px 1fr;}
+    .form-group > h3 {font-size: 1.2rem;}
+    .form-group input {
+        height: 60px;
+        padding: 0 28px;
+        font-size: 1.2rem;
+    }
+    .form-disabled {
+        padding: 0 28px;
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+    .form-txt {
+        padding: 10px 0 0 20px;
+        font-size: 1.2rem;
+    }
+    .form-txt::after {top: 14px;}
+    .form-view input {padding-right: 60px;}
+    .form-view .view {
+        width: 52px;
+        height: 60px;
+        background-size: 28px;
+    }
+    .form-view .view.on {background-position-y: 20px;}
+    .form-examine input {padding-right: 132px;}
+    .form-examine button {
+        height: 60px;
+        padding: 0 32px;
+        font-size: 1.1rem;
+    }
+
+    /* textarea */
+    .form-group textarea {
+        height: 240px;
+        padding: 16px 24px;
+        border-radius: 24px;
+        font-size: 1.2rem;
+    }
+
+    /* checkbox */
+    .form-chk label {
+        padding-left: 38px;
+        font-size: 1.1rem;
+        background-position-y: -2px;
+        background-size: 32px;
+    }
+    .form-chk > div {padding-top: 12px;}
+    .form-chk > div ul {
+        row-gap: 8px;
+        padding: 16px 20px 16px 34px;
+        border-radius: 24px;
+    }
+    .form-chk > div ul li {
+        padding-left: 4px;
+        font-size: 1.1rem;
+    }
+
+    /* choice */
+    .form-choice label {
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+
+    /* select */
+    .form-select.col3 {column-gap: 24px;}
+    .form-select select {
+        height: 60px;
+        padding-left: 44%;
+        font-size: 1.2rem;
+        background-position-x: calc(100% - 20px);
+        background-size: 32px;
+    }
+    .form-select.col3 select {padding-left: 38%;}
+    .form-select > span {
+        line-height: 60px;
+        font-size: 1.2rem;
+    }
+
+    /* date */
+    .form-date {padding: 0 28px;}
+    .form-date input {
+        padding: 0;
+        border: 0;
+    }
+    .form-date select {
+        padding-left: 32px;
+        font-size: 1.2rem;
+        background-position-x: calc(100% - 20px);
+        background-size: 32px;
+    }
+
+    /* divide */
+    .form-divide {column-gap: 24px;}
+    .form-divide > span {
+        line-height: 60px;
+        font-size: 1.2rem;
+    }
+
+    /* accordion */
+    .acco-box li h3 {
+        padding: 24px 220px 24px 76px;
+        font-size: 1.2rem;
+    }
+    .acco-box.faq li h3 {padding: 24px 120px;}
+    .acco-box li h3 span {
+        right: 128px;
+        font-size: 1.1rem;
+    }
+    .acco-box li h3::after {
+        right: 76px;
+        width: 32px;
+        height: 32px;
+    }
+    .acco-box.faq li h3::before {
+        left: 76px;
+        width: 32px;
+        height: 32px;
+    }
+    .acco-box li div {padding: 24px 76px;}
+    .acco-box li div p {font-size: 1.1rem;}
+    .acco-search {padding-top: 16px;}
+    .acco-search input {
+        padding: 0 40px;
+        border-bottom: 3px solid #4AAF4E;
+        font-size: 1.1rem;
+        line-height: 48px;
+    }
+    .acco-search span {
+        width: 48px;
+        height: 48px;
+        background-position: -4px 4px;
+        background-size: 36px;
+    }
+
+    /* page */
+    .page-box {padding: 48px 0;}
+    .page-box li {
+        width: 44px;
+        height: 44px;
+    }
+    .page-box li a {
+        font-size: 20px;
+        line-height: 44px;
+    }
+    .page-box .page-icon {
+        background-position-y: 8px;
+        background-size: 26px;
+    }
+
+    /* confirm */
+    .confirm-box {
+        width: 440px;
+        padding: 24px 28px;
+    }
+    .confirm-box > p {
+        margin-bottom: 20px;
+        font-size: 1.1rem;
+    }
+    .confirm-btn {column-gap: 20px;}
+    .confirm-btn > * {font-size: 1.1rem;}
+
+    /* img - modal */
+    .img-modal div {
+        width: 600px;
+        padding: 16px;
+        border-radius: 12px;
+    }
+    .img-modal span {
+        top: -18px;
+        right: -18px;
+        width: 44px;
+        height: 44px;
+        border-width: 3px;
+        background-size: 32px;
+    }
+
+    /* header */
+    header nav {height: 76px;}
+    header nav a,
+    header nav button {
+        width: 76px;
+        height: 76px;
+        background-size: 34px;
+    }
+    header nav h1 {
+        font-size: 1.3rem;
+        line-height: 76px;
+    }
+
+    /* menu */
+    .menu-box {width: 460px;}
+    .menu-box .logo {
+        padding: 0 40px;
+        margin-bottom: 24px;
+        line-height: 80px;
+    }
+    .menu-box .logo img {width: 200px;}
+    .menu-box > select {
+        right: 80px;
+        padding-right: 32px;
+        font-size: 1.1rem;
+        line-height: 80px;
+        background-size: 26px;
+    }
+    .menu-box .close {
+        width: 80px;
+        height: 80px;
+        background-size: 32px;
+    }
+    .menu-info {padding-bottom: 48px;}
+    .menu-info a {
+        padding-top: 72px;
+        font-size: 1.3rem;
+        background-size: 56px;
+    }
+    .menu-item {
+        row-gap: 48px;
+        padding: 48px;
+    }
+    .menu-item li a {
+        padding-left: 44px;
+        font-size: 1.3rem;
+        background-size: 26px;
+    }
+    .menu-box .sign {
+        right: 48px;
+        bottom: 48px;
+        padding: 8px 0 8px 56px;
+        font-size: 1.3rem;
+        background-size: 40px;
+    }
+}
+
+@media(min-width: 1024px) {}

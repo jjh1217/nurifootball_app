@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>MyPage</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage active">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="btn-ftb">
+            <section class="box-lr mypage_bg">
+                <div class="mypage_tit bb-0">
+                    <h2>홍길동님의 스텟 정보</h2>
+                    <p class="c-eee">나만의 스텟 정보를 등록 및 수정할 수 있습니다.</p>
+                </div><!--//mypage_tit-->
+            </section>
+
+            <section class="box-lr">
+                <ul class="mypage_stet">
+                    <li>
+                        <p>생년월일 ： 1996.03.22 (만 27세)</p>
+                    </li>
+                    <li>
+                        <p>신체 ： 184cm │ 84kg</p>
+                    </li>
+                    <li>
+                        <p>왼발 ： 2</p>
+                    </li>
+                    <li>
+                        <p>오른발 ： 5</p>
+                    </li>
+                    <li>
+                        <p>
+                            개인기 ： 
+                            <span class="on">1</span>
+                            <span class="on">2</span>
+                            <span class="on">3</span>
+                            <span>4</span>
+                            <span>5</span>
+                        </p>
+                    </li>
+                </ul><!--//mypage_stet-->
+            </section>
+
+            <div class="box-line"></div>
+
+            <section class="box-lr">
+                <article class="mypage_position">
+                    <div>
+                        <span></span>
+                        <h3>
+                            <p class="c-main">미드필더（MID）</p>
+                            <p>타입 입니다.</p>
+                        </h3>
+                    </div>
+                    <p>
+                        공격수와 수비수 사이에서 플레이하며 상대편의 공을 빼앗는 것, 공을 우리 편의 것으로 계속 만드는 것, 
+                        공을 공격수에게 배급하는 것, 간혹 득점을 하는 것 등이 미드필더의 주요 임무이다.
+                    </p>
+                </article>
+            </section><!--//mypage_position-->
+            
+            <div class="btn-box">
+                <a href="./mypage_update_stet.html" class="btn btn-light">스텟 수정하기</a>
+                <!--
+                    스텟 수정
+                    <a href="./mypage_update_stet.html" class="btn btn-light">스텟 수정하기</a>
+                -->
+            </div>
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

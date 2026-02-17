@@ -1,0 +1,6 @@
+<svg id="popup_mail_m" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_167" data-name="패스 167" d="M49.026,49h33.78a4.8,4.8,0,0,1,4.826,4.686V77.118A4.8,4.8,0,0,1,82.805,81.8H49.026A4.8,4.8,0,0,1,44.2,77.118V53.686A4.731,4.731,0,0,1,49.026,49Z" transform="translate(-1.916 -1.402)" fill="none" stroke="#4aaf4e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="4"/>
+  <path id="패스_168" data-name="패스 168" d="M44.2,53.3,64,66.5,83.8,53.3" fill="none" stroke="#4aaf4e" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="4"/>
+  <path id="패스_169" data-name="패스 169" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_170" data-name="패스 170" d="M48,0A48,48,0,1,1,0,48,48,48,0,0,1,48,0Z" transform="translate(16 16)" fill="none" stroke="#4aaf4e" stroke-linecap="round" stroke-width="5"/>
+</svg>

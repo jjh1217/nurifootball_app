@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>MyPage</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage active">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="btn-ftb">
+            <section class="box-lr">
+                <article class="mypage_tit">
+                    <h2>클럽 멤버</h2>
+                    <p>소속된 클럽 멤버의 상세 정보입니다.</p>
+                </article><!--//mypage_tit-->
+            </section>
+
+            <section class="box-lr">
+                <article class="mypage_CmemberDetail">
+                    <div>
+                        <h2>유빛나리</h2>
+                        
+                        <!--
+                            클럽장인 경우
+                            <span class="cap">클럽장</span>
+                        -->
+                        <span>일반</span>
+                    </div>
+                    <ul class="bw_list pb-0">
+                        <li>
+                            <p>생년월일</p>
+                            <p>2003.06.18</p>
+                        </li>
+                        <li>
+                            <p>신장</p>
+                            <p>178 cm</p>
+                        </li>
+                        <li>
+                            <p>체중</p>
+                            <p>78 kg</p>
+                        </li>
+                        <li>
+                            <p>왼발</p>
+                            <p>4</p>
+                        </li>
+                        <li>
+                            <p>오른발</p>
+                            <p>5</p>
+                        </li>
+                        <li>
+                            <p>개인기</p>
+                            <p class="star">
+                                <span class="on"></span>
+                                <span class="on"></span>
+                                <span class="on"></span>
+                                <span></span>
+                                <span></span>
+                            </p>
+                        </li>
+                        <li>
+                            <p>포지션</p>
+                            <p>미드필더</p>
+                        </li>
+                    </ul><!--//bw_list-->
+                </article><!--//mypage_CmemberDetail-->
+            </section>
+
+            <!-- 일반 멤버인 경우 / 클럽장이 본인의 정보를 보는 경우 -->
+            <div class="btn-box">
+                <a href="javascript:window.history.back();" class="btn">확인</a>
+            </div>
+
+            <!-- 구단주가 일반 멤버를 보는 경우
+            <div class="btn-box commu_btn">
+                <a href="javascript:window.history.back();" class="btn btn-light">목록</a>
+                <a href="./mypage_club_grant.html" class="btn">권한 설정</a>
+            </div> -->
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

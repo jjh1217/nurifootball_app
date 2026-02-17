@@ -1,0 +1,7 @@
+<svg id="menu" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <circle id="타원_83" data-name="타원 83" cx="9" cy="9" r="9" transform="translate(91.8 26.7)" fill="#4aaf4e"/>
+  <rect id="사각형_604" data-name="사각형 604" width="128" height="128" fill="none"/>
+  <line id="선_236" data-name="선 236" x2="56" transform="translate(20.5 35.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+  <line id="선_237" data-name="선 237" x2="56" transform="translate(20.5 67.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+  <line id="선_238" data-name="선 238" x2="80" transform="translate(20.5 99.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+</svg>

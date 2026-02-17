@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Message</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note active">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="commu_ftb">
+            <div class="commu_tab">
+                <ul class="full">
+                    <li><a href="./note_receive.html">받은쪽지함</a></li>
+                    <li><a href="./note_send.html" class="active">보낸쪽지함</a></li>
+                    <li><a href="./note_save.html">보관함</a></li>
+                </ul>
+            </div>
+
+            <section class="note_tot">
+                <h3>총 <span class="c-main">12</span>개</h3>
+                <p class="note_all">전체 선택</p>
+            </section><!--//note_tot-->
+
+            <!-- 
+                검색 후 보여지는 검색 결과 
+                <div class="commu_searchResult">
+                    <p>' 축구화 ' 의 검색 결과입니다.</p>
+                    <span></span>
+                </div>
+            -->
+
+            <ul class="note_list">
+                <li>
+                    <div class="form-chk">
+                        <label for="chk1">
+                            <input type="checkbox" id="chk1">
+                        </label>
+                    </div>
+                    <a href="note_send_detail.html">
+                        <p>김누리</p>
+                        <p>21.01.23</p>
+                        <h3 class="t-ellip">안녕하세요 풋린이입니다.</h3>
+                    </a>
+                </li>
+                <li>
+                    <div class="form-chk">
+                        <label for="chk3">
+                            <input type="checkbox" id="chk3">
+                        </label>
+                    </div>
+                    <a href="note_send_detail.html">
+                        <p>축구왕</p>
+                        <p>21.01.23</p>
+                        <h3 class="t-ellip">축구화 질문 있습니다!</h3>
+                    </a>
+                </li>
+            </ul><!--//note_list-->
+
+            <!--
+                쪽지가 없는 경우
+                <div class="list_none bt-0">
+                    <span></span>
+                    <h3>받은 쪽지 목록이 없습니다.</h3>
+                    <p>쪽지 서비스를 통하여 다양한 사람들과 소통해보세요.</p>
+                </div>
+            -->
+
+            <div class="page-box">
+                <ol>
+                    <li><a href="#" class="page-icon page-first">맨 처음</a></li>
+                    <li><a href="#" class="page-icon page-prev">이전</a></li>
+                    <li><a href="#" class="active">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><a href="#">4</a></li>
+                    <li><a href="#">5</a></li>
+                    <li><a href="#" class="page-icon page-next">다음</a></li>
+                    <li><a href="#" class="page-icon page-last">맨 끝</a></li>
+                </ol>
+            </div><!--page-box-->
+        </main>
+
+        <ul class="commu_bot">
+            <li><span class="search">검색</span></li>
+            <li><span class="del">삭제</span></li>
+            <li><span class="save">보관</span></li>
+        </ul><!--//commu_bot-->
+
+        <form action="" autocomplete="off" class="commu_search" onkeypress="return enterBrakey(event)">
+            <section>
+                <input type="search" placeholder="검색어를 입력해주세요.">
+                <button type="button">확인</button>
+                <p>＊ 검색어 입력 후 확인을 눌러주세요.</p>
+                <span>닫기</span>
+            </section>
+        </form><!--//commu_search-->
+
+        <section class="confirm-modal">
+            <article class="confirm-box last">
+                <p></p>
+                <div class="confirm-btn">
+                    <span class="confirm-cancel">취소</span>
+
+                    <!-- 쪽지 삭제 -->
+                    <button type="button" class="confirm-done noteDel_done mypage_ok">확인</button>
+
+                    <!-- 쪽지 보관 -->
+                    <button type="button" class="confirm-done noteSave_done mypage_ok">확인</button>
+                </div>
+            </article>
+            <article class="confirm-box gate">
+                <p></p>
+                <div class="confirm-btn">
+                    <span class="confirm-done">확인</span>
+                </div>
+            </article>
+        </section><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

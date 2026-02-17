@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Community</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community active">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="btn-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-lr">
+                <h2 class="commu_tit">자유게시판 작성</h2>
+                <article class="form-box f-60">
+                    <div class="form-group">
+                        <h3>작성자</h3>
+                        <p class="form-disabled">홀란드짱</p>
+                    </div>
+                    <div class="form-group" data-type="title">
+                        <h3>제목</h3>
+                        <input type="text">
+                    </div>
+                    <div class="form-group" data-type="content">
+                        <h3>내용</h3>
+                        <textarea></textarea>
+                    </div>
+                    <div class="form-group">
+                        <h3>파일</h3>
+                        <ul class="commu_file">
+                            <li>
+                                <div>
+                                    <input type="file" id="c_file1">
+                                    <label for="c_file1">이미지</label>
+                                </div>
+                            </li>
+                            <li>
+                                <div>
+                                    <input type="file" id="c_file2">
+                                    <label for="c_file2">이미지</label>
+                                </div>
+                            </li>
+                            <li>
+                                <div>
+                                    <input type="file" id="c_file3">
+                                    <label for="c_file3">이미지</label>
+                                </div>
+                            </li>
+                        </ul>
+                        <p class="form-txt c-red">첨부파일은 이미지 확장자 파일만 가능합니다.</p>
+                        <p class="form-txt c-red">이미지는 최대 3장까지만 등록 가능합니다.</p>
+                    </div>
+                </article><!--//form-box-->
+            </section>
+            
+            <div class="btn-box commu_btn">
+                <a href="./community_free.html" class="btn btn-light">목록</a>
+                <button type="button" class="btn confirm-open">글 작성</button>
+            </div><!--//btn-box-->
+
+            <div class="error-wrap">
+                <div class="error-box">
+                    <span></span>
+                    <p>게시글 제목을 작성하는데에 있어서 에러가 발생했습니다.</p>
+                    <p>부적절한 내용이 포함 되어있습니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+    
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <p>입력하신 정보로 게시글이 등록됩니다.<br>게시글을 등록 하시겠습니까?</p>
+                    <div class="confirm-btn">
+                        <span class="confirm-cancel">취소</span>
+                        <button type="button" class="confirm-done commuFree_ok">확인</button>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Community</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community active">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="btn-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-lr">
+                <h2 class="commu_tit">신규 클럽 등록</h2>
+                <article class="form-box f-60">
+                    <div class="form-group" data-type="clubName">
+                        <h3>클럽명</h3>
+                        <p class="form-disabled">누리풋볼 FC</p>
+                    </div>
+                    <div class="form-group" data-type="place">
+                        <h3>지역</h3>
+                        <input type="text" placeholder="ex）서울" value="수원">
+                    </div>
+                    <div class="form-group">
+                        <h3>시간</h3>
+                        <div class="form-select col3">
+                            <select>
+                                <option value="평일">평일</option>
+                                <option value="주말" selected>주말</option>
+                            </select>
+                            <span>-</span>
+                            <select>
+                                <option value="오전" selected>오전</option>
+                                <option value="오후">오후</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <h3>플레이</h3>
+                        <div class="form-select">
+                            <select>
+                                <option value="밸런스">밸런스</option>
+                                <option value="공격적">공격적</option>
+                                <option value="수비적" selected>수비적</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" data-type="choice">
+                        <h3>유니폼</h3>
+                        <div class="form-choice uniform">
+                            <label for="choice_1" class="active">
+                                <span>유</span>
+                                <input type="checkbox" id="choice_1" checked>
+                            </label>
+                            <label for="choice_2">
+                                <span>무</span>
+                                <input type="checkbox" id="choice_2">
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group color" data-type="color">
+                        <h3>색상</h3>
+                        <input type="text" placeholder="ex）검은색" value="검은색">
+                    </div>
+                    <div class="form-group commu_embl" data-type="embl">
+                        <h3>엠블럼</h3>
+                        <label for="club_img" class="hide">
+                            엠블럼 이미지 등록<br>
+                            <span class="c-red">※ 엠블럼 이미지가 없을시에는<br>팀 관련 이미지를 등록해주세요.</span>
+                        </label>
+                        <input type="file" id="club_img">
+                        <div>
+                            <img src="./assets/img/p2_on.png">
+                            <span class="del">엠블럼 제거</span>
+                        </div>
+                    </div>
+                    <div class="form-group" data-type="contentInfo">
+                        <h3>소개</h3>
+                        <textarea placeholder="클럽에 대한 소개글">우리 팀은 단합력이 좋고 팀워크가 뛰어난 팀입니다. 수비적인 플레이를 지향 하지만 역습에는 누구보다 빠르게 치고 들어가며 빠른 판단이 장점이며 끝까지 최선을 다하는 팀 입나다.</textarea>
+                    </div>
+                    <div class="form-chk" data-type="agree">
+                        <label>
+                            <span>클럽 등록에 대한 약관 동의</span>
+                            <input type="checkbox">
+                        </label>
+                        <div>
+                            <ul>
+                                <li>클럽 등록 시 허위 사실을 기재하여 발각될 경우 모든 책임은 본인에게 있습니다.</li>
+                                <li>위의 모든 항목은 필수 항목이며, 모두 입력 및 등록해 주시기 바랍니다.</li>
+                                <li>신규 클럽 생성 후 3달 이상 주기적인 활동이 없는 경우 휴면 클럽으로 전환 됩니다.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article><!--//form-box-->
+            </section>
+            
+            <div class="btn-box commu_btn">
+                <a href="./community_club.html" class="btn btn-light">목록</a>
+                <button type="button" class="btn confirm-open">클럽 수정</button>
+            </div><!--//btn-box-->
+
+            <div class="error-wrap">
+                <div class="error-box">
+                    <span></span>
+                    <p>게시글 제목을 작성하는데에 있어서 에러가 발생했습니다.</p>
+                    <p>부적절한 내용이 포함 되어있습니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+    
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <p>입력하신 정보로 클럽 정보가 수정됩니다.<br>클럽 정보를 수정 하시겠습니까?</p>
+                    <div class="confirm-btn">
+                        <span class="confirm-cancel">취소</span>
+                        <button type="button" class="confirm-done commuClub_ok">확인</button>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

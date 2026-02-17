@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127.73" height="127.73" viewBox="0 0 127.73 127.73">
+  <g id="team_green" transform="translate(-0.25 -0.27)">
+    <g id="그룹_188_1_" transform="translate(-6223.125 -943.294)">
+      <g id="타원_61_1_" transform="translate(6351.043 1229.53)">
+        <circle id="타원_95" data-name="타원 95" cx="10.71" cy="10.71" r="10.71" transform="translate(-76.84 -246.9)" fill="none"/>
+        <circle id="타원_96" data-name="타원 96" cx="8.31" cy="8.31" r="8.31" transform="translate(-74.44 -244.5)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+      </g>
+      <g id="타원_62_1_" transform="translate(6359.983 1227.295)">
+        <circle id="타원_97" data-name="타원 97" cx="10.71" cy="10.71" r="10.71" transform="translate(-57.23 -251.8)" fill="none"/>
+        <circle id="타원_98" data-name="타원 98" cx="8.31" cy="8.31" r="8.31" transform="translate(-54.83 -249.4)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+      </g>
+      <g id="타원_63_1_" transform="translate(6343.22 1227.295)">
+        <circle id="타원_99" data-name="타원 99" cx="10.71" cy="10.71" r="10.71" transform="translate(-94 -251.8)" fill="none"/>
+        <circle id="타원_100" data-name="타원 100" cx="8.31" cy="8.31" r="8.31" transform="translate(-91.6 -249.4)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+      </g>
+      <path id="패스_141_1_" d="M6292.72,1044.88h.78a7.7,7.7,0,0,0,3.95-1.37,4.047,4.047,0,0,0,1.95-2.45,9.545,9.545,0,0,0,.68-3.12v-19.41a5.813,5.813,0,0,0-5.42-6.19,5.743,5.743,0,0,0-.83,0h-15.1c-7.4,0-7.08,6.19-7.08,6.19v19.71c0,6.32,7.08,6.64,7.08,6.64Z" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+      <path id="패스_143_1_" d="M6268.09,1002.42h-18.15s-7.34-.64-7.34,6.44v22.09s-1.1,5.55,5.65,5.55h19.84" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+      <path id="패스_144_1_" d="M6305.43,1036.49h18.15s7.34.64,7.34-6.44v-22.1s1.1-5.55-5.65-5.55h-19.85" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    <rect id="사각형_492_1_" width="127.73" height="127.73" transform="translate(0.25 0.27)" fill="none"/>
+  </g>
+</svg>

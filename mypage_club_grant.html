@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>MyPage</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage active">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="btn-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-lr">
+                <div class="mypage_tit">
+                    <h2>권한 설정</h2>
+                    <p>클럽장은 소속 멤버의 권한을 설정할 수 있습니다.</p>
+                </div><!--//mypage_tit-->
+            </section>
+
+            <section class="box-lr">
+                <article class="mypage_grant">
+                    <ul>
+                        <li>
+                            <label for="chk1">
+                                <span>클럽장</span>
+                                <input type="checkbox" id="chk1">
+                            </label>
+                        </li>
+                        <li>
+                            <label for="chk2" class="active">
+                                <span>일반 멤버</span>
+                                <input type="checkbox" id="chk2" checked>
+                            </label>
+                        </li>
+                        <li>
+                            <label for="chk3">
+                                <span>내보내기</span>
+                                <input type="checkbox" id="chk3">
+                            </label>
+                        </li>
+                    </ul>
+                    <div>
+                        <h3>주의사항</h3>
+                        <p>클럽장 권한은 클럽내에서 단 한 명만 가능합니다.</p>
+                        <p>클럽장 본인의 권한은 설정이 불가능합니다.</p>
+                        <p>일반 멤버에게 클럽장 권한 설정시 기존 클럽장은 일반 멤버로 자동 변경됩니다.</p>
+                        <p>일반 멤버를 내보낼시 클럽에서 완전히 퇴출되어 해당 클럽의 재가입이 불가능합니다.</p>
+                    </div>
+                </article><!--//mypage_grant-->
+            </section>
+
+            <div class="btn-box commu_btn">
+                <a href="./mypage_club_detail.html" class="btn btn-light">취소</a>
+                <span class="btn confirm-open">권한 설정</span>
+            </div><!--//btn-box-->
+
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-cancel">취소</span>
+                        <button type="button" class="confirm-done mypage_ok">확인</button>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //권한 - 체크 효과
+            $(".mypage_grant input[type='checkbox']").on("click", function(){
+                $(".mypage_grant input[type='checkbox']").prop("checked", false);
+                $(this).prop("checked", true);
+                if ($(this).prop("checked")) {
+                    $(".mypage_grant label").removeClass("active");
+                    $(this).parents("label").addClass("active");
+                }
+            });
+
+            //권한 - 확인 modal
+            $(".confirm-open").on("click", function(){
+                if($("#chk1").is(":checked")) {
+                    $(".last p").html("멤버의 권한이 클럽장으로 설정됩니다.<br>클럽장 권한을 부여 하시겠습니까?");
+                } else if($("#chk2").is(":checked")) {
+                    $(".last p").html("멤버의 권한을 일반 멤버로 설정됩니다.<br>일반 멤버 권한을 부여 하시겠습니까?"); 
+                } else if($("#chk3").is(":checked")) {
+                    $(".last p").html("퇴출된 멤버는 재가입이 불가능합니다.<br>멤버를 퇴출 하시겠습니까?"); 
+                }
+            });
+        });
+    </script>
+</html>

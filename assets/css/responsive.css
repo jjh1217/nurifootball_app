@@ -1,0 +1,916 @@
+@media(min-width: 360px) {
+    /* predict */
+    .predict_chkItem .home {padding-left: 12px;}
+    .predict_chkItem .away {padding-right: 12px;}
+    .predict_chkItem label img {width: 32px;}
+}
+@media(min-width: 768px) {
+    /* banner */
+    .main_bg {background-image: url(../img/bg_main_1024.png);}
+    .main_bg div h2 {
+        margin-bottom: 16px;
+        font-size: 4.5rem;
+    }
+    .main_bg div span {
+        padding-top: 52px;
+        font-size: 1.3rem;
+        background-size: 48px;
+    }
+    .sub_bg.about {background-image: url(../img/bg_about_1024.png);}
+    .sub_bg.academy {background-image: url(../img/bg_academy_1024.png);}
+    .sub_bg div {left: 64px;}
+    .sub_bg div span {
+        margin-bottom: 8px;
+        font-size: 1.8rem;
+    }
+    .sub_bg div h2 {font-size: 3.8rem;}
+    .sub_bg div p {
+        padding-top: 68px;
+        font-size: 1.1rem;
+    }
+
+    /* main */
+    .main_tit {margin-bottom: 48px;}
+    .main_tit h3 {
+        margin-bottom: 8px;
+        font-size: 1.5rem;
+        background-size: 36px;
+    }
+    .main_tit p {font-size: 1.2rem;}
+    .main_thum {column-gap: 32px;}
+    .main_thum li a p {
+        padding-top: 12px;
+        font-size: 1.2rem;
+    }
+    .main_prediction a {padding: 48px 0;}
+    .main_prediction a span {
+        width: 68px;
+        height: 68px;
+    }
+    .main_prediction a h3 {
+        padding: 24px 0;
+        font-size: 3rem;
+    }
+    .main_prediction a button {
+        padding: 16px 80px;
+        margin-bottom: 24px;
+        font-size: 1.2rem;
+    }
+    .main_prediction a p {font-size: 1.2rem;}
+    .main_club {column-gap: 48px;}
+    .main_club li a img {
+        width: 128px;
+        margin-bottom: 16px;
+    }
+    .main_club li p {font-size: 1.2rem;}
+    .main_footer {padding: 48px 0;}
+    .main_footer ul {column-gap: 24px;}
+    .main_footer li a {font-size: 1.1rem;}
+    .main_footer img {
+        width: 240px;
+        padding: 32px 0;
+    }
+    .main_footer p {font-size: 1rem;}
+
+    /* about */
+    .about_tit {margin-bottom: 48px;}
+    .about_tit h3 {
+        margin-bottom: 8px;
+        font-size: 2rem;
+    }
+    .about_tit p {font-size: 1.1rem;}
+    .about_info {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0 32px;
+    }
+    .about_stadium {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0 32px;
+    }
+    .about_member li::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+    .about_member li .more {display: none;}
+    .about_member li > img {
+        float: left;
+        width: 55%;
+    }
+    .about_member li > div {
+        display: block;
+        float: left;
+        position: static;
+        width: 45%;
+        padding: 32px 0 32px 48px;
+    }
+    .about_member li > div .close {display: none;}
+    .about_member li > div h4 {
+        font-size: 1.2rem;
+    }
+    .about_member li > div h3 {
+        padding: 4px 0 32px;
+        font-size: 1.5rem;
+    }
+    .about_member li > div h3::after {
+        left: -50%;
+        bottom: 18px;
+        width: 150%;
+        height: 2px;
+    }
+    .about_member li > div p {
+        margin-bottom: 16px;
+        font-size: .9rem;
+    }
+    .about_member .flex-direction-nav {
+        padding: 24px 0;
+    }
+    .about_member .flex-direction-nav a {
+        width: 52px;
+        height: 52px;
+    }
+    .about_memberTxt p {
+        font-size: 1.2rem;
+    }
+    .about_price ul {
+        column-gap: 32px;
+        margin-bottom: 48px;
+    }
+    .about_price li {padding: 32px 0;}
+    .about_price li h3 {
+        margin-bottom: 32px;
+        font-size: 1.8rem;
+    }
+    .about_price li h3::after {
+        bottom: -18px;
+        width: 68px;
+        height: 5px;
+    }
+    .about_price li p {font-size: 1.1rem;}
+    .about_price > p {
+        margin-bottom: 32px;
+        font-size: 1.2rem;
+    }
+    .about_price > span {
+        padding: 16px 80px;
+        font-size: 1.2rem;
+    }
+    .about_map {margin-bottom: 48px;}
+    .about_map .customOL a {
+        padding: 0 64px 0 20px;
+        font-size: 1.1rem;
+        line-height: 44px;
+    }
+    .about_map .customOL a::after {
+        width: 44px;
+        height: 44px;
+        background-size: 30px;
+    }
+    .about_map .customOL span {
+        width: 60px;
+        height: 60px;
+    }
+    .about_contact {row-gap: 32px;}
+    .about_contact li {row-gap: 8px;}
+    .about_contact li h3 {font-size: 1.2rem;}
+    .about_contact li p {font-size: 1.1rem;}
+
+    /* acedemy */
+    .academy_choice {
+        row-gap: 32px;
+        width: 400px;
+        padding: 0;
+    }
+    .academy_choice h2 {
+        margin-bottom: 24px;
+        font-size: 1.5rem;
+    }
+    .academy_item {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0 48px;
+    }
+    .academy_item img {align-self: center;}
+    .academy_item ul {
+        row-gap: 32px;
+        align-self: center;
+    }
+    .academy_item.oppose {grid-auto-flow: column dense;}
+    .academy_item.oppose img {grid-column: 2 / span 1;}
+    .academy_bgFixed {background-image: url(../img/academy_youth3_1024.png);}
+    .academy_field .field_img {
+        gap: 24px;
+        margin-bottom: 32px;
+    }
+    .academy_field > p {
+        margin-bottom: 32px;
+        font-size: 1.2rem;
+    }
+    .academy_field > span {
+        padding: 16px 80px;
+        font-size: 1.2rem;
+    }
+
+    /* result */
+    .result_box img {width: 152px;}
+    .result_box h3 {font-size: 2rem;}
+    .result_box p {font-size: 1.3rem;}
+
+    /* login */
+    .login_etc a {font-size: 1.1rem;}
+    .login_etc .line {margin-right: 32px;}
+    .login_etc .line::after {
+        top: 54%;
+        right: -17px;
+    }
+
+    /* mypage */
+    .mypage_tit {padding: 40px 0;}
+    .mypage_tit h2 {font-size: 1.5rem;}
+    .mypage_tit p {
+        padding-top: 12px;
+        font-size: 1.1rem;
+    }
+    .mypage_tit > div {row-gap: 12px;}
+    .mypage_tit > div span {
+        padding: 4px 28px;
+        font-size: 1rem;
+    }
+    .mypage_tit > div .info,
+    .mypage_tit > div .link {
+        width: 32px;
+        height: 32px;
+    }
+    .mypage_tit > div .game {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+    .mypage_point {
+        padding: 32px 0;
+    }
+    .mypage_point div h2 {
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+    }
+    .mypage_point div h3 {font-size: 2.5rem;}
+    .mypage_point a {
+        padding-right: 32px;
+        font-size: 1.2rem;
+        background-size: 26px;
+    }
+    .mypage_cate {padding: 48px 0;}
+    .mypage_cate a {
+        padding-top: 72px;
+        font-size: 1.2rem;
+        background-size: 84px;
+    }
+    .mypage_cate li > span {
+        right: 60px;
+        bottom: 32px;
+        width: 24px;
+        font-size: .9rem;
+        line-height: 24px;
+    }
+    .mypage_moveMain {padding-bottom: 48px;}
+    .mypage_moveMain li a {
+        column-gap: 32px;
+        padding: 24px 48px 24px 0;
+        background-size: 28px;
+    }
+    .mypage_moveMain li a p {font-size: 1.2rem;}
+
+    /* mypage - form */
+    .mypage_star li {
+        width: 48px;
+        height: 60px;
+        background-size: 40px;
+    }
+    .mypage_away {padding-top: 12px;}
+    .mypage_away ul {
+        row-gap: 12px;
+        height: 160px;
+        padding: 12px 16px;
+        border-radius: 24px;
+    }
+    .mypage_away li {
+        grid-template-columns: 36px 1fr;
+        column-gap: 12px;
+    }
+    .mypage_away li span {font-size: 1.1rem;}
+
+    /* mypage - stet */
+    .mypage_stet {
+        row-gap: 16px;
+        padding: 40px 0;
+    }
+    .mypage_stet li p {
+        font-size: 1.2rem;
+        line-height: 28px;
+    }
+    .mypage_stet li p span {
+        width: 26px;
+        height: 28px;
+        background-size: 24px;
+    }
+    .mypage_position {
+        row-gap: 24px;
+        padding-top: 40px;
+    }
+    .mypage_position div {
+        grid-template-columns: 132px 1fr;
+        column-gap: 32px;
+    }
+    .mypage_position div span {height: 132px;}
+    .mypage_position div h3 p {font-size: 1.3rem;}
+    .mypage_position > p {font-size: 1.2rem;}
+
+    /* mypage - move */
+    .mypage_move li {padding: 24px 0;}
+    .mypage_move a {
+        grid-template-columns: 1fr 88px;
+        row-gap: 10px;
+    }
+    .mypage_move a p {font-size: 1.2rem;}
+    .mypage_move a h3 {font-size: 1.1rem;}
+    
+    /* mypage - club */
+    .mypage_Cdetail {padding: 40px 0;}
+    .mypage_Cdetail div {
+        grid-template-columns: 100px 1fr;
+        column-gap: 16px;
+        margin-bottom: 32px;
+    }
+    .mypage_Cdetail div h2 {font-size: 2.1rem;}
+    .mypage_Cdetail ul {
+        display: grid;
+        grid-template-columns: 45% 55%;
+        border-radius: 24px;
+        padding: 16px 0;
+    }
+    .mypage_Cdetail li p {padding: 16px 0;}
+    .mypage_Cdetail li p span {font-size: 1.1rem;}
+    .mypage_Cdetail li p span:nth-of-type(2) {font-size: 1.8rem;}
+    .mypage_Cdetail .btn {margin-top: 32px;}
+    .mypage_Cmember {padding: 40px 0;}
+    .mypage_Cmember div {margin-bottom: 24px;}
+    .mypage_Cmember div h2 {font-size: 1.3rem;}
+    .mypage_Cmember div h3 {
+        padding-left: 26px;
+        font-size: 1.1rem;
+        background-size: 22px;
+    }
+    .mypage_Cmember li a {
+        grid-template-columns: 24% 24% 24% 1fr;
+        padding-right: 64px;
+        background-size: 22px;
+    }
+    .mypage_Cmember li p {
+        font-size: 1.1rem;
+        line-height: 64px;
+    }
+    .mypage_Cmember li p.cap {
+        padding-left: 24px;
+        background-size: 22px;
+    }
+    .mypage_CmemberDetail {padding-top: 40px;}
+    .mypage_CmemberDetail > div {column-gap: 16px;}
+    .mypage_CmemberDetail > div h2 {font-size: 1.8rem;}
+    .mypage_CmemberDetail > div span {
+        padding: 0 20px;
+        font-size: 1rem;
+        line-height: 30px;
+    }
+    .mypage_CmemberDetail > div span.cap {
+        padding: 0 16px 0 34px;
+        background-position-x: 8px;
+        background-size: 20px;
+    }
+    .mypage_CmemberDetail .bw_list {padding-top: 40px;}
+    .mypage_grant {padding-top: 40px;}
+    .mypage_grant ul {
+        row-gap: 24px;
+        margin-bottom: 40px;
+    }
+    .mypage_grant label {
+        font-size: 1.2rem;
+        line-height: 58px;
+    }
+    .mypage_grant label.active {
+        background-position-x: 10px;
+        background-size: 44px;
+    }
+    .mypage_grant div {row-gap: 12px;}
+    .mypage_grant div h3 {font-size: 1.2rem;}
+    .mypage_grant div p {
+        padding-left: 18px;
+        font-size: 1.1rem;
+    }
+
+    /* between - list */
+    .bw_list {
+        row-gap: 28px;
+        padding: 48px 0;
+    }
+    .bw_list li p {font-size: 1.2rem;}
+    .bw_list li p a {
+        right: -76px;
+        padding: 2px 18px;
+        font-size: 1rem;
+    }
+    .bw_list li .star {column-gap: 6px;}
+    .bw_list li .star span {
+        width: 29px;
+        height: 29px;
+    }
+
+    /* community - common */
+    .commu_ftb {padding: 76px 0;}
+    .commu_tab {overflow-x: hidden;}
+    .commu_tab ul {width: 100%;}
+    .commu_tab li a {
+        padding: 0 12px;
+        font-size: 1.2rem;
+        line-height: 76px;
+    }
+    .commu_tab li a.active::after {height: 4px;}
+    .commu_tit {
+        padding: 48px 0;
+        font-size: 1.7rem;
+    }
+    .commu_btn {column-gap: 20px;}
+
+    /* community - file */
+    .commu_file {
+        column-gap: 16px;
+        padding: 16px;
+        border-radius: 24px;
+    }
+    .commu_file li > div label {
+        padding: 71px 0 32px;
+        font-size: 1.1rem;
+        background-position-y: 32px;
+        background-size: 32px;
+    }
+    .commu_file li > p .del {
+        right: -8px;
+        top: -8px;
+        width: 24px;
+        height: 24px;
+        background-size: 16px;
+    }
+
+    /* community - mblem */
+    .commu_embl label {
+        padding: 48px 0;
+        border-radius: 24px;
+        font-size: 1.1rem;
+    }
+    .commu_embl > div {
+        padding: 24px 24px 20px 24px;
+        border-radius: 12px;
+    }
+    .commu_embl > div img {
+        width: 60%;
+        margin: 0 auto 8px;
+    }
+    .commu_embl > div span {
+        padding-left: 26px;
+        font-size: 1.2rem;
+        background-size: 24px;
+    }
+
+    /* community - list */
+    .commu_list li > a {
+        grid-template-columns: 1fr 80px;
+        column-gap: 24px;
+        padding: 32px 80px;
+    }
+    .commu_list li img {margin-bottom: 24px;}
+    .commu_list li div h3 {
+        margin-bottom: 16px;
+        font-size: 1.2rem;
+    }
+    .commu_list li div p {font-size: 18px;}
+    .commu_list li div p:nth-of-type(2) {column-gap: 16px;}
+    .commu_list li div p .view {
+        padding-left: 26px;
+        background-position-y: 6px;
+        background-size: 20px;
+    }
+    .commu_list li div p .heart {
+        padding-left: 24px;
+        background-position-y: 3px;
+        background-size: 20px;
+    }
+    .commu_list li .reply {
+        width: 68px;
+        height: 68px;
+        font-size: 1.2rem;
+        line-height: 66px;
+    }
+
+    /* community - bottom */
+    .commu_bot li {position: relative;}
+    .commu_bot li > span, 
+    .commu_bot li > a {
+        padding-left: 32px;
+        font-size: 1.1rem;
+        line-height: 76px;
+        background-size: 30px;
+    }
+    .commu_bot .more {background-size: 68px;}
+    .commu_bot .more_item {
+        width: 100px;
+        padding: 0 10px;
+    }
+    .commu_bot .more_item::after,
+    .commu_bot .more_item::before {
+        border-left: 16px solid transparent;
+        border-right: 16px solid transparent;
+        border-top: 16px solid #4AAF4E;
+    }
+    .commu_bot .more_item::after {border-top: 16px solid #131418;}
+    .commu_bot .more_item a {
+        padding: 8px 0;
+        font-size: 1rem;
+    }
+
+    /* community - search */
+    .commu_search {padding: 24px 80px;}
+    .commu_search input {
+        height: 52px;
+        padding: 0 120px 0 32px;
+        font-size: 1.2rem;
+    }
+    .commu_search input::-webkit-search-cancel-button {
+        width: 40px;
+        height: 52px;
+        background-size: 26px;
+    }
+    .commu_search button {
+        padding: 0 40px;
+        font-size: 1.1rem;
+        line-height: 52px;
+    }
+    .commu_search p {
+        padding-top: 12px;
+        font-size: 1.1rem;
+    }
+    .commu_search span {
+        right: 12px;
+        font-size: 1.2rem;
+    }
+    .commu_searchResult {padding: 24px 155px 24px 80px;}
+    .commu_searchResult p {font-size: 1.1rem;}
+    .commu_searchResult span {
+        right: 80px;
+        width: 75px;
+        height: 75px;
+        background-position-x: right;
+        background-size: 28px;
+    }
+
+    /* community - game */
+    .commu_game li {padding: 24px 48px;}
+    .commu_game section img {width: 60px;}
+    .commu_game section h3 {font-size: 1.1rem;}
+    .commu_game div h3 {font-size: 2.5rem;}
+    .commu_game div p {row-gap: 8px;}
+    .commu_game div p span {font-size: 1.1rem;}
+
+    /* community - club */
+    .commu_club li a {
+        grid-template-columns: 88px 1fr;
+        column-gap: 24px;
+        padding: 28px 80px;
+    }
+    .commu_club li div {column-gap: 16px;}
+    .commu_club li div h3 {font-size: 1.2rem;}
+    .commu_club li div span {
+        padding: 2px 20px;
+        font-size: 1rem;
+    }
+    .commu_club li div p {
+        padding-top: 10px;
+        font-size: 1.1rem;
+    }
+
+    /* community - club detail */
+    .commu_Cdetail article {
+        width: 440px;
+        padding: 48px 40px;
+        border-radius: 24px;
+    }
+    .commu_Cdetail .close {
+        right: 12px;
+        top: 12px;
+        width: 32px;
+        height: 32px;
+        background-size: 28px;
+    }
+    .commu_Cdetail article > ul {column-gap: 20px;}
+    .commu_Cdetail article > ul li {
+        padding: 6px 40px;
+        font-size: 1.2rem;
+    }
+    .commu_Cdetail article > h2 {
+        grid-template-columns: 80px 1fr;
+        column-gap: 16px;
+        padding: 36px 0;
+    }
+    .commu_Cdetail article > h2 p {font-size: 2.2rem;}
+    .commu_Cinfo > p {
+        padding-left: 26px;
+        font-size: 1.2rem;
+    }
+    .commu_Cmember > div {
+        max-height: 340px;
+        margin-bottom: 32px;
+    }
+    .commu_Cmember th {
+        padding: 16px 0;
+        font-size: 1.2rem;
+    }
+    .commu_Cmember tbody tr:nth-of-type(1) td {padding-top: 20px;}
+    .commu_Cmember td {
+        padding-bottom: 20px;
+        font-size: 1.2rem;
+    }
+    .commu_Cmember > p {font-size: 1.2rem;}
+    .commu_Capply {
+        grid-template-columns: 60px 1fr;
+        column-gap: 12px;
+        height: 60px;
+    }
+    .commu_Capply span {font-size: 1.3rem;}
+
+    /* community - detail */
+    .commu_detail {padding: 48px 0;}
+    .commu_Dinfo {
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+    }
+    .commu_Dinfo > h3 {font-size: 1.3rem;}
+    .commu_Dinfo > h2 {
+        padding: 4px 0 18px;
+        font-size: 1.7rem;
+    }
+    .commu_Dinfo > span {
+        bottom: 42px;
+        width: 64px;
+        height: 64px;
+        background-size: 29px;
+    }
+    .commu_Dinfo > ul {row-gap: 8px;}
+    .commu_Dinfo li {column-gap: 20px;}
+    .commu_Dinfo li p {font-size: 1.2rem;}
+    .commu_Dinfo .crud {column-gap: 18px;}
+    .commu_Dinfo .crud > * {
+        width: 32px;
+        height: 32px;
+    }
+    .commu_Dinfo .crud .update {
+        width: 30px;
+        height: 30px;
+    }
+    .commu_Dcontent > img {margin-bottom: 24px;}
+    .commu_Dcontent > iframe {
+        height: 440px;
+        margin-bottom: 24px;
+    }
+    .commu_Dcontent > p {font-size: 1.2rem;}
+    .commu_Dcontent > ul {padding-top: 60px;}
+    .commu_Dcontent li {column-gap: 18px;}
+    .commu_Dcontent li > * {font-size: 1.1rem;}
+    .commu_Dcontent li .view {
+        padding-left: 32px;
+        background-position-y: 4px;
+        background-size: 24px;
+    }
+    .commu_Dcontent li .heart {
+        padding-left: 28px;
+        background-size: 22px;
+    }
+
+    /* reply */
+    .reply_form {border-width: 14px;}
+    .reply_form input {
+        height: 60px;
+        padding: 0 48px;
+        font-size: 1.2rem;
+    }
+    .reply_form input::-webkit-search-cancel-button {
+        width: 40px;
+        height: 60px;
+        background-size: 24px;
+    }
+    .reply_box {padding-bottom: 74px;}
+    .reply_box h2 {padding: 24px 76px;}
+    .reply_box h2 p {
+        padding-left: 40px;
+        font-size: 1.3rem;
+        background-size: 34px;
+    }
+    .reply_box h2 span {font-size: 1.5rem;}
+    .reply_box li {padding: 24px 76px;}
+    .reply_box li > h3 {margin-bottom: 12px;}
+    .reply_box li > h3 span {font-size: 1.1rem;}
+    .reply_box li > p {font-size: 1.1rem;}
+    .reply_box li .crud {
+        column-gap: 14px;
+        padding-top: 6px;
+    }
+    .reply_box li .crud span {font-size: 1rem;}
+    .reply_update {padding-top: 16px;}
+    .reply_update input {
+        padding: 16px 16px 48px 16px;
+        font-size: 1.1rem;
+    }
+    .reply_update p {
+        column-gap: 14px;
+        padding: 0 16px;
+        bottom: 14px;
+    }
+    .reply_update p span {font-size: 1rem;}
+    .reply_box .more {padding: 24px;}
+    .reply_box .more span {
+        padding-right: 32px;
+        font-size: 1.1rem;
+        background-position-y: 1px;
+        background-size: 28px;
+    }
+
+    /* note */
+    .note_tot {padding: 24px 80px;}
+    .note_tot > h3 {font-size: 1.1rem;}
+    .note_tot .note_all {
+        padding-left: 32px;
+        font-size: 1.1rem;
+        background-size: 28px;
+    }
+    .note_list li {
+        grid-template-columns: 32px 1fr;
+        padding: 24px 80px;
+        column-gap: 24px;
+    }
+    .note_list .form-chk label {
+        width: 32px;
+        height: 32px;
+    }
+    .note_list a {
+        grid-template-columns: 1fr 88px;
+        row-gap: 10px;
+    }
+    .note_list a p {font-size: 1.2rem;}
+    .note_list a h3 {font-size: 1.1rem;}
+    .note_write {
+        right: 40px;
+        bottom: 44px;
+        width: 60px;
+        height: 60px;
+        background-position-y: 7px;
+        background-size: 40px;
+    }
+    .note_club {
+        column-gap: 16px;
+        padding-top: 32px;
+    }
+    .note_club .btn {padding: 0 60px;}
+
+    /* list- none */
+    .list_none {padding: 32px 0 40px;}
+    .list_none span {
+        width: 88px;
+        height: 88px;
+        margin-bottom: 8px;
+    }
+    .list_none h3 {
+        margin-bottom: 12px;
+        font-size: 1.2rem;
+    }
+    .list_none p {font-size: 1.1rem;}
+    .list_none .btn {
+        width: 200px;
+        font-size: 1.1rem;
+        line-height: 52px;
+        margin-top: 28px;
+    }
+
+    /* predict */
+    .predict_info {padding: 32px 0 52px;}
+    .predict_info > div {margin-bottom: 52px;}
+    .predict_info > div p {font-size: 1.1rem;}
+    .predict_info > div a {
+        padding-right: 32px;
+        font-size: 1.1rem;
+        background-position-y: -1px;
+        background-size: 28px;
+    }
+    .predict_info > h2 {
+        margin-bottom: 16px;
+        font-size: 2.8rem;
+    }
+    .predict_info ul {
+        row-gap: 8px;
+        margin-bottom: 16px;
+    }
+    .predict_info ul li {column-gap: 16px;}
+    .predict_info ul li p {font-size: 1.2rem;}
+    .predict_info .comment {font-size: 1.1rem;}
+    .predict_info .point {padding-top: 16px;}
+    .predict_info .point span {
+        padding-left: 34px;
+        font-size: 1.3rem;
+        background-position-y: 1px;
+        background-size: 28px;
+    }
+    .predict_chk {row-gap: 48px;}
+    .predict_chkItem {grid-template-columns: repeat(3, 1fr);}
+    .predict_chkItem label {
+        grid-template-columns: 1fr;
+        column-gap: 16px;
+        padding: 24px 0;
+    }
+    .predict_chkItem .home {padding-left: 24px;}
+    .predict_chkItem .away {padding-right: 24px;}
+    .predict_chkItem label img {width: 48px;}
+    .predict_chkItem h3 {row-gap: 16px;}
+    .predict_chkItem label h3 p {font-size: 1.2rem;}
+    .predict_chkItem label h3 span {
+        font-size: 1.7rem;
+        line-height: 24px;
+    }
+    .predict_chkItem .hold p span {font-size: 1.1rem;}
+    .predict_chkDate {padding-top: 12px;}
+    .predict_chkDate span {
+        padding-left: 30px;
+        font-size: 1.1rem;
+        background-position-y: 2px;
+        background-size: 21px;
+    }
+    .predict_chkRatio {
+        column-gap: 20px;
+        padding-top: 12px;
+    }
+    .predict_chkRatio p {column-gap: 8px;}
+    .predict_chkRatio p img {width: 24px;}
+    .predict_chkRatio p span {font-size: 1.1rem;}
+    .predict_chkBtn {padding-top: 48px;}
+    .predict_chkBtn .btn {
+        width: 400px;
+        margin: 0 auto;
+    }
+    .predict_chkBtn p {
+        margin-bottom: 24px;
+        font-size: 1.1rem;
+    }
+    .predict_date {margin-bottom: 48px;}
+    .predict_date li a {
+        font-size: 1.2rem;
+        line-height: 60px;
+    }
+    .predict_select {margin-bottom: 16px;}
+    .predict_select > p {font-size: 1.1rem;}
+    .predict_select > div h3 {
+        padding-right: 32px;
+        font-size: 1.1rem;
+        background-size: 30px;
+    }
+    .predict_select > div ul {
+        top: 36px;
+        border-width: 3px;
+    }
+    .predict_select > div a {
+        font-size: .9rem;
+        line-height: 36px;
+    }
+    .predict_history li {
+        grid-template-columns: 1fr 60px;
+        padding: 24px 0;
+    }
+    .predict_history li h4 {column-gap: 24px;}
+    .predict_history li h4 p {font-size: 1.1rem;}
+    .predict_history li h4 p .line {margin-right: 18px;}
+    .predict_history li h4 p .line::after {right: -12px;}
+    .predict_history li h3 {
+        padding-top: 10px;
+        font-size: 1.2rem;
+    }
+    .predict_history li a {background-size: 32px;}
+
+    /* ready */
+    .ready_box > span {
+        width: 150px;
+        height: 150px;
+    }
+    .ready_box > h2 {
+        padding: 12px 0 24px;
+        font-size: 1.8rem;
+    }
+    .ready_box > p {font-size: 1.1rem;}
+
+    /* trems */
+    .trems_box {padding-top: 48px;}
+    .trems_box p {font-size: 1.1rem;}
+}
+
+@media(min-width: 1024px) {}

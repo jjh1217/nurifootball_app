@@ -1,0 +1,6 @@
+<svg id="mypage_move" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_28_1_" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_29" d="M46,37.33H31.181a9.91,9.91,0,0,0-9.851,9.963V92.227a9.91,9.91,0,0,0,9.849,9.965H75.6a9.91,9.91,0,0,0,9.851-9.963V77.256" transform="translate(8.414 -0.542)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path id="패스_30" d="M48,72.637H61.284L98.921,32.47a10.508,10.508,0,0,0,0-14.178,8.981,8.981,0,0,0-13.285,0h0L48,58.459V72.637" transform="translate(2 11.363)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <line id="선_73" x2="13.27" y2="13.59" transform="translate(79.23 38.91)" fill="none" stroke="#4aa74d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+</svg>

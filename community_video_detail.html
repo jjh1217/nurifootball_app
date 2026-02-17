@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Community</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community active">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-lr">
+                <article class="commu_detail">
+                    <div class="commu_Dinfo">
+                        <h3>동영상게시판</h3>
+                        <h2>이곳은 누리풋볼!</h2>
+                        <ul>
+                            <li>
+                                <p class="c-777">작성자</p>
+                                <p>누리풋볼관리자</p>
+                            </li>
+                            <li>
+                                <p class="c-777">등록일</p>
+                                <p>2021.10.29 20:55:37</p>
+                            </li>
+                        </ul>
+                        <span></span>
+                    </div><!--//commu_Dinfo-->
+
+                    <div class="commu_Dcontent">
+                        <iframe src="https://www.youtube.com/embed/1To-PbUF9vk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <p>강남한복판에서 풋살을 즐기실 분들에게 이곳을 소개합니다</p>
+                        <ul>
+                            <li>
+                                <span class="view">77</span>
+                                <span class="heart">33</span>
+                            </li>
+                            <li>
+                                <a href="./community_video.html">목록</a>
+                            </li>
+                        </ul>
+                    </div><!--//commu_Dcontent-->
+                </article><!--//commu_detail-->
+            </section>
+
+            <div class="box-line"></div>
+
+            <form action="" autocomplete="off" class="reply_form">
+                <input type="search" placeholder="TALK를 입력해주세요.">
+            </form><!--//reply_form-->
+
+            <section class="reply_box">
+                <h2>
+                    <p>댓글</p>
+                    <span>98</span>
+                </h2>
+                <ul>
+                    <li>
+                        <h3>
+                            <span>축린이</span>
+                            <span>2021.09.30 20:33:56</span>
+                        </h3>
+                        <p>오 강남에도 이런곳이 있었다니!</p>
+
+                        <!-- 본인이 작성한 경우 -->
+                        <div class="crud">
+                            <span>수정</span>
+                            <span>삭제</span>
+                        </div>
+                        <div class="reply_update">
+                            <input type="text">
+                            <p>
+                                <span>취소</span>
+                                <span class="c-eee">수정</span>
+                            </p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3>
+                            <span>내가바로축구왕이다</span>
+                            <span>2021.09.30 20:33:56</span>
+                        </h3>
+                        <p>여기에서 풋살하면 아주 나이스 플레이가 잘 나오겠는걸 한번 가봐야겠다.</p>
+
+                        <!-- 일반적인 경우 -->
+                        <div class="crud">
+                            <span>신고</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="more"><span>더보기</span></div>
+
+                <!--
+                    댓글이 없는 경우
+                    <div class="list_none bb-0">
+                        <span></span>
+                        <h3>등록된 TALK이 없습니다.</h3>
+                        <p>승부 예측에 관한 다양한 의견의<br>TALK을 등록해 보세요.</p>
+                    </div>
+                -->
+            </section><!--//reply_box-->
+        </main>
+
+        <section class="confirm-modal">
+            <article class="confirm-box last">
+                <p></p>
+                <div class="confirm-btn">
+                    <span class="confirm-cancel">취소</span>
+
+                    <!-- 댓글 수정 -->
+                    <span class="confirm-done replyUpdate_done">확인</span>
+
+                    <!-- 댓글 삭제 -->
+                    <span class="confirm-done replyDel_done">확인</span>
+
+                    <!-- 댓글 신고 -->
+                    <span class="confirm-done replyReport_done">확인</span>
+                </div>
+            </article>
+            <article class="confirm-box gate">
+                <p></p>
+                <div class="confirm-btn">
+                    <span class="confirm-done">확인</span>
+                </div>
+            </article>
+        </section><!--//confirm-modal-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //게시글 - 좋아요
+            $(".commu_Dinfo > span").on("click", function(){
+                $(this).toggleClass("on");
+                var heart = parseInt($(".commu_Dcontent .heart").text());
+                if($(this).hasClass("on")) {
+                    $(".commu_Dcontent .heart").text(heart+1);
+                } else {
+                    $(".commu_Dcontent .heart").text(heart-1);
+                }
+            });
+
+            //댓글 입력
+            $(".reply_form").on("click", "input", function(){
+                $(".reply_box .crud").slideDown(200);
+                $(".reply_update").slideUp(200);
+            });
+
+            //댓글 - 수정, 삭제
+            $(document).on("click", ".reply_box .crud span", function(){
+                if($(this).text() == "수정") {
+                    $(this).closest("li").addClass("update_on");
+                    $(".reply_box .crud").slideDown(200);
+                    $(".reply_update").slideUp(200);
+                    $(".reply_update input").removeClass("update");
+                    $(this).parents(".crud").slideUp(200);
+                    $(this).parents(".crud").siblings(".reply_update").find("input").addClass("update");
+                    var update_txt = $(this).closest("li").children("p").text();
+                    $(this).parents(".crud").siblings(".reply_update").slideDown(200,function(){
+                        $(this).children("input").val(update_txt).focus();
+                    });
+                } else if($(this).text() == "삭제") {
+                    $(this).closest("li").addClass("delete_on");
+                    confirmOpen();
+                    showLast();
+                    $(".last .confirm-done").hide();
+                    $(".last .replyDel_done").show();
+                    $(".last p").html("삭제된 댓글을 복구할 수 없습니다.<br>댓글을 삭제 하시겠습니까?");
+                    console.log('a')
+                } else if($(this).text() == "신고") {
+                    confirmOpen();
+                    showLast();
+                    $(".last .confirm-done").hide();
+                    $(".last .replyReport_done").show();
+                    $(".last p").html("신고시 관리자에게 신고 처리됩니다.<br>댓글을 신고 하시겠습니까?");
+                }
+            });
+
+            //댓글 수정 입력란
+            $(document).on("click", ".reply_update span", function(){
+                if($(this).text() == "취소") {
+                    $(".reply_box .crud").slideDown(200);
+                    $(".reply_update").slideUp(200);
+                    $(".update_on").removeClass();
+                } else if($(this).text() == "수정") {
+                    confirmOpen();
+                    $(".confirm-done").hide();
+                    $(".update_on").show();
+                    $(".last .confirm-done").hide();
+                    $(".last .replyUpdate_done").show();
+                    showLast();
+                    $(".last p").html("입력하신 정보로 댓글이 수정됩니다.<br>댓글을 수정 하시겠습니까?");
+                }
+            });
+
+            //댓글 - 실행 (삭제, 수정)
+            $(".confirm-done").on("click", function(){
+                if($(this).hasClass("replyDel_done")){
+                    $(".delete_on").remove();
+                } else if($(this).hasClass("replyUpdate_done")){
+                    var update_txt =  $(".update_on input").val();
+                    console.log(update_txt);
+                    $(".update_on > p").text(update_txt);
+                    $(".reply_box .crud").slideDown(200);
+                    $(".reply_update").slideUp(200);
+                }
+            });
+
+            //댓글 - 실행 취소 (삭제, 수정)
+            $(".confirm-cancel").on("click", function(){
+                $(".delete_on").removeClass();
+            });
+
+            //댓글 - 더보기
+            $(".reply_box").on("click", ".more", function(){
+                //댓글 더보기 ajax 실행
+            });
+        });
+    </script>
+</html>

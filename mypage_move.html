@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>MyPage</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage active">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-lr">
+                <div class="mypage_tit bb-0">
+                    <h2>나의 활동</h2>
+                    <p>누리풋볼 커뮤니티 활동 내역입니다.</p>
+                </div><!--//mypage_tit-->
+            </section>
+
+            <section class="box-lr">
+                <ul class="predict_date">
+                    <li><a href="#" class="active">전체</a></li>
+                    <li><a href="#">1개월</a></li>
+                    <li><a href="#">2개월</a></li>
+                    <li><a href="#">3개월</a></li>
+                    <li><a href="#">6개월</a></li>
+                    <li><a href="#">12개월</a></li>
+                </ul><!--//predict_date-->
+
+                <div class="predict_select">
+                    <p>총 <span class="c-main">12</span>건</p>
+                    <div>
+                        <h3>게시글</h3>
+                        <ul>
+                            <li><a href="#">게시글</a></li>
+                            <li><a href="#">댓글</a></li>
+                        </ul>
+                    </div>
+                </div><!--//predict_select-->
+
+                <ul class="mypage_move">
+                    <li>
+                        <a href="./community_free_detail_my.html">
+                            <p>자유게시판</p>
+                            <p>21.11.12</p>
+                            <h3 class="t-ellip">안녕하세요 풋린이입니다. 풋살고수분들의 조언을 듣고싶습니다.</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./community_sub_detail_my.html">
+                            <p>용병게시판</p>
+                            <p>21.08.24</p>
+                            <h3 class="t-ellip">[모집] 서울 주말 저녁7시 용병 모집합니다.</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./community_free_detail_my.html">
+                            <p>자유게시판</p>
+                            <p>21.03.03</p>
+                            <h3 class="t-ellip">손흥민 득점왕 축하합니다~~</h3>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./community_sub_detail_my.html">
+                            <p>용병게시판</p>
+                            <p>21.01.13</p>
+                            <h3 class="t-ellip">[지원] 볼 잘 찹니다!</h3>
+                        </a>
+                    </li>
+                </ul> <!--//mypage_move-->
+
+                <!--
+                    나의 활동 목록이 없는 경우
+                    <div class="list_none bt-0">
+                        <span></span>
+                        <h3>나의 활동 목록이 존재하지 않습니다.</h3>
+                        <p>누리풋볼의 다양한 서비스를 이용해 보세요.</p>
+                    </div>
+                -->
+            </section>
+
+            <div class="page-box">
+                <ol>
+                    <li><a href="#" class="page-icon page-first">맨 처음</a></li>
+                    <li><a href="#" class="page-icon page-prev">이전</a></li>
+                    <li><a href="#" class="active">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><a href="#">4</a></li>
+                    <li><a href="#">5</a></li>
+                    <li><a href="#" class="page-icon page-next">다음</a></li>
+                    <li><a href="#" class="page-icon page-last">맨 끝</a></li>
+                </ol>
+            </div><!--page-box-->
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //predict_select 열기
+            $(".predict_select h3").on("click", function () {
+                $(this).toggleClass("on");
+                if ($(this).hasClass("on")) {
+                    //열기
+                    $(".predict_select ul").slideDown(200);
+                } else {
+                    //닫기
+                    $(".predict_select ul").slideUp(200);
+                }
+            });
+
+            //predict_select  닫기
+            $("html").on("click", function (e) {
+                if (!$(e.target).hasClass("on")) {
+                    $(".predict_select h3").removeClass("on");
+                    $(".predict_select ul").slideUp(200);
+                }
+            });
+        });
+    </script>
+</html>

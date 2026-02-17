@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Community</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community active">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="btn-ftb" onkeypress="return enterBrakey(event)">
+            <section class="box-lr">
+                <h2 class="commu_tit">클럽 가입 신청</h2>
+                <article class="form-box f-60">
+                    <div class="form-group">
+                        <h3>클럽명</h3>
+                        <p class="commu_Capply">
+                            <img src="./assets/img/team_symbol1.png" alt="클럽심볼">
+                            <span>대한민국FC</span>
+                        </p>
+                    </div>
+                    <div class="form-group">
+                        <h3>클럽장</h3>
+                        <p class="form-disabled">넘버원</p>
+                    </div>
+                    <div class="form-group">
+                        <h3>신청자</h3>
+                        <p class="form-disabled">패스의신</p>
+                    </div>
+                    <div class="form-group" data-type="title">
+                        <h3>제목</h3>
+                        <input type="text">
+                    </div>
+                    <div class="form-group" data-type="content">
+                        <h3>내용</h3>
+                        <textarea></textarea>
+                    </div>
+                </article><!--//form-box-->
+            </section>
+            
+            <div class="btn-box commu_btn">
+                <a href="./community_club.html" class="btn btn-light">목록</a>
+                <button type="button" class="btn confirm-open">가입 신청</button>
+            </div><!--//btn-box-->
+
+            <div class="error-wrap">
+                <div class="error-box">
+                    <span></span>
+                    <p>게시글 제목을 작성하는데에 있어서 에러가 발생했습니다.</p>
+                    <p>부적절한 내용이 포함 되어있습니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+    
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <p>입력하신 정보로 클럽장에게 신청이 요청됩니다.<br>클럽 가입 신청을 하시겠습니까?</p>
+                    <div class="confirm-btn">
+                        <span class="confirm-cancel">취소</span>
+                        <button type="button" class="confirm-done commuClub_ok">확인</button>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

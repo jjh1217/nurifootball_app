@@ -1,0 +1,7 @@
+<svg id="speech_bubble_main" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_162" data-name="패스 162" d="M0,0H128V128H0Z" fill="none"/>
+  <path id="패스_163" data-name="패스 163" d="M16,106.7l6.9-20.8C9.3,65.7,16.6,39.5,39.3,27.3s52.2-5.6,65.9,14.6,6.3,46.4-16.4,58.5a53.383,53.383,0,0,1-47.7.9L16,106.7" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="6"/>
+  <line id="선_236" data-name="선 236" y2="0.1" transform="translate(64 64)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="9"/>
+  <line id="선_237" data-name="선 237" y2="0.1" transform="translate(42.7 64)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="9"/>
+  <line id="선_238" data-name="선 238" y2="0.1" transform="translate(85.3 64)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="9"/>
+</svg>

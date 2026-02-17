@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>Account</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <form action="" autocomplete="off" class="btn-ftb" onkeypress="return enterBrakey(event)">
+            <section class="form-tit">
+                <h2>아이디 찾기</h2>
+            </section><!--//form-tit-->
+
+            <section class="box-lr">
+                <article class="form-box">
+                    <div class="form-group" data-type="email">
+                        <h3>이메일</h3>
+                        <input type="text">
+                        <p class="form-txt">입력하신 메일로 아이디가 발송됩니다.</p>
+                    </div>
+                    <script src='https://www.google.com/recaptcha/api.js'></script>
+                    <div class="g-wrap">
+                        <div class="g-box">
+                            <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                        </div>
+                    </div>
+                </article><!--//form-box-->
+            </section>
+            
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">아이디 찾기</button>
+            </div><!--//btn-box-->
+
+            <div class="error-wrap">
+                <div class="error-box">
+                    <span></span>
+                    <p>게시글 제목을 작성하는데에 있어서 에러가 발생했습니다.</p>
+                    <p>부적절한 내용이 포함 되어있습니다.</p>
+                </div>
+            </div><!--//error-wrap-->
+            
+            <section class="confirm-modal">
+                <article class="confirm-box last">
+                    <p>입력하신 메일로 아이디가 발송됩니다.<br>아이디를 찾으시겠습니까?</p>
+                    <div class="confirm-btn">
+                        <span class="confirm-cancel">취소</span>
+                        <button type="button" class="confirm-done mailInfo_ok">확인</button>
+                    </div>
+                </article>
+                <article class="confirm-box gate">
+                    <p></p>
+                    <div class="confirm-btn">
+                        <span class="confirm-done">확인</span>
+                    </div>
+                </article>
+            </section><!--//confirm-modal-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

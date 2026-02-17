@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="레이어_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#777778;}
+	.st2{fill:none;stroke:#777778;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:7.3333;}
+</style>
+<g>
+	<path class="st0" d="M0,0h128v128H0V0z"/>
+	<g>
+		<path class="st0" d="M0,0h128v128H0V0z"/>
+	</g>
+	<g id="Icon_attention_outline-2" transform="translate(2 2)">
+		<path id="Path" class="st1" d="M66.45,80.27c0,2.06-1.67,3.72-3.72,3.72c-2.06,0-3.72-1.67-3.72-3.72c0-2.06,1.67-3.72,3.72-3.72
+			C64.78,76.55,66.45,78.21,66.45,80.27z"/>
+		<path id="Path-2" class="st1" d="M62.73,39.33c2.06,0,3.72,1.67,3.72,3.72v22.33c0,2.06-1.67,3.72-3.72,3.72
+			c-2.06,0-3.72-1.67-3.72-3.72V43.05C59.01,41,60.67,39.33,62.73,39.33z"/>
+	</g>
+	<circle class="st2" cx="64" cy="64" r="42.55"/>
+</g>
+</svg>

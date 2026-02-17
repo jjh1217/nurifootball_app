@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1, width=device-width, viewport-fit=cover">
+        <title>NuriFootball</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <p>
+                <img src="./assets/img/loading.gif" alt="로고심볼이미지">
+                <span>Nuri Football</span>
+            </p>
+        </div><!--//loading-->
+
+        <header>
+            <nav>
+                <a href="javascript:window.history.back();" class="prev"></a>
+                <h1>MyPage</h1>
+                <button class="menu"></button>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-wrap">
+            <article class="menu-back"></article>
+            <article class="menu-box">
+                <a href="./main.html" class="logo"><img src="./assets/icon/logo_main.svg" alt="로고이미지"></a>
+                <select>
+                    <option value="">한국어</option>
+                    <option>English</option>
+                </select>
+                <span class="close"></span>
+                <div class="menu-info">
+                    <a href="./mypage.html" class="mypage active">마이페이지</a>
+                    <a href="./predict.html" class="predict">승부예측</a>
+                    <a href="./note_receive.html" class="note">쪽지함</a>
+                </div>
+                <ul class="menu-item">
+                    <li><a href="./about.html" class="info">누리풋볼 소개</a></li>
+                    <li><a href="./academy_choice.html" class="academy">누리 아카데미</a></li>
+                    <li><a href="community_free.html" class="community">커뮤니티</a></li>
+                    <li><a href="./notice.html" class="notice">공지사항</a></li>
+                    <li><a href="./faq.html" class="faq">자주묻는질문</a></li>
+                    <li><a href="./trems_service.html" class="trems">약관 및 개인정보</a></li>
+                </ul>
+                <a href="./login.html" class="sign login">로그인</a>
+            </article>
+        </section><!--//menu-wrap-->
+
+        <main class="box-ft">
+            <section class="box-lr">
+                <div class="mypage_tit bb-0">
+                    <h2>포인트 지급</h2>
+                    <p>이벤트를 통해 지급된 포인트 내역입니다.</p>
+                </div><!--//mypage_tit-->
+            </section>
+
+            <section class="box-lr">
+                <ul class="predict_date">
+                    <li><a href="#" class="active">전체</a></li>
+                    <li><a href="#">1개월</a></li>
+                    <li><a href="#">2개월</a></li>
+                    <li><a href="#">3개월</a></li>
+                    <li><a href="#">6개월</a></li>
+                    <li><a href="#">12개월</a></li>
+                </ul><!--//predict_date-->
+
+                <div class="predict_select">
+                    <p>총 <span class="c-main">65</span>건</p>
+                </div><!--//predict_select-->
+
+                <ul class="predict_history">
+                    <li>
+                        <div>
+                            <h4>
+                                <p>
+                                    <span class="line">지급일자</span>
+                                    <span>대기 중</span>
+                                </p>
+                                <p class="c-main">+3000p</p>
+                            </h4>
+                            <h3>21년 제9회차 승부예측（10경기）</h3>
+                        </div>
+                        <a href="./predict_result_my_o.html"></a>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>
+                                <p>
+                                    <span class="line">지급일자</span>
+                                    <span>21.08.25</span>
+                                </p>
+                                <p class="c-main">+2000p</p>
+                            </h4>
+                            <h3>21년 제6회차 승부예측（8경기）</h3>
+                        </div>
+                        <a href="./predict_result_my_o.html"></a>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>
+                                <p>
+                                    <span class="line">지급일자</span>
+                                    <span>21.06.12</span>
+                                </p>
+                                <p class="c-main">+5000p</p>
+                            </h4>
+                            <h3>21년 제5회차 승부예측（10경기）</h3>
+                        </div>
+                        <a href="./predict_result_my_o.html"></a>
+                    </li>
+                    <li>
+                        <div>
+                            <h4>
+                                <p>
+                                    <span class="line">지급일자</span>
+                                    <span>21.05.05</span>
+                                </p>
+                                <p class="c-main">+1500p</p>
+                            </h4>
+                            <h3>21년 제4회차 승부예측（10경기）</h3>
+                        </div>
+                        <a href="./predict_result_my_o.html"></a>
+                    </li>
+                </ul><!--//predict_history-->
+
+                <!--
+                    포인트 지급 목록이 없는 경우
+                    <div class="list_none bt-0">
+                        <span></span>
+                        <h3>포인트 지급 내역이 존재하지 않습니다.</h3>
+                        <p>이벤트를 통해 포인트를 획득해 보세요.</p>
+                    </div>
+                -->
+            </section>
+
+            <div class="page-box">
+                <ol>
+                    <li><a href="#" class="page-icon page-first">맨 처음</a></li>
+                    <li><a href="#" class="page-icon page-prev">이전</a></li>
+                    <li><a href="#" class="active">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><a href="#">4</a></li>
+                    <li><a href="#">5</a></li>
+                    <li><a href="#" class="page-icon page-next">다음</a></li>
+                    <li><a href="#" class="page-icon page-last">맨 끝</a></li>
+                </ol>
+            </div><!--page-box-->
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>
